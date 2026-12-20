@@ -1,5 +1,5 @@
 <a href="https://github.com/yaashica">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Yaashica+Sakthivel&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=ECE+Undergrad+%7C+IEEE+AESS+Chair+%7C+RTL+Designer+%7C+Space+Tech+Enthusiast&descAlignY=62&descSize=16" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Yaashica+Sakthivel&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=ECE+Grad+%7C+IEEE+AESS+Chair+%7C+RTL+Designer+%7C+Space+Tech+Enthusiast&descAlignY=62&descSize=16" />
 </a>
 
 <div align="center">
